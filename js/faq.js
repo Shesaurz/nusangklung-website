@@ -79,7 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Angklung play
         const images = document.querySelectorAll(".event-img");
-        const angklungAudio = new Audio("../sound/angklung.mp3");
+        const angklungAudio = new Audio("sound/angklung.mp3");
         let currentIndex = 0;
 
         document.getElementById("playAngklung").addEventListener("click", () => {
