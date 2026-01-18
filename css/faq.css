@@ -1,0 +1,141 @@
+.container {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.faq-columns {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: start;
+    margin-top: 40px;
+    height: 600px;
+}
+
+.h2-faq {
+    text-align: center;
+    font-size: 43px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 30px;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column; 
+    gap: 25px;
+}
+
+.faq-question {
+    font-size: 16px;
+    font-weight: bold;
+    display: grid;
+    width: 75%;
+    padding: 16px;
+    border: 1px solid #5d5d5d;
+    border-radius: 25px;
+    cursor: pointer;
+    text-align: left;
+    margin-left: 100px;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+    transition: background 0.3s;
+}
+
+.faq-question:hover {
+    background-color: #6893a5; 
+    color: #fff;
+}
+
+.faq-answer {
+    font-size: 15px;
+    display: none; 
+    padding: 15px;
+    width: 65%;
+    background-color: #d4d4d4;
+    border-radius: 0 0 25px 25px;
+    margin-left: 120px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.angklung-play {
+    position: relative;
+    cursor: pointer;
+    margin-left: 80px;
+    margin-top: -35px;
+}
+
+.angklung-play p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    margin-left: -15px;
+}
+
+.event-img {
+    display: none;
+    width: 180px;
+    height: auto;
+    margin-top: 50px;
+}
+
+.event-img.active {
+    display: block;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px); 
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+
+    .faq-columns {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .h2-faq {
+        font-size: 32px;
+        padding: 10px;
+    }
+
+    .faq-list {
+        align-items: center;
+    }
+
+    .faq-question {
+        width: 100%;
+        margin-left: 0;
+        font-size: 15px;
+        padding: 14px;
+    }
+
+    .faq-answer {
+        width: 100%;
+        margin-left: 0;
+        font-size: 14px;
+        border-radius: 0 0 20px 20px;
+    }
+
+    .angklung-play {
+        margin-left: 0;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .angklung-play p {
+        margin-left: 0;
+        font-size: 15px;
+    }
+
+    .event-img {
+        width: 140px;
+        margin: 20px auto 0;
+    }
+}

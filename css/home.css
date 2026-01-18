@@ -1,0 +1,240 @@
+.container {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.h2-event {
+    text-align: center;
+    font-size: 43px;
+    font-weight: bold;
+}
+
+.slogan-section {
+    position: relative;
+    width: 100%;
+    height: 400px; 
+    overflow: hidden;
+    object-fit: scale-down;
+}
+
+.slogan-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 2s ease-in-out;
+    border-radius: 0 0 30px 30px;
+}
+
+.NUSAE-information {
+    text-align: center;
+    margin-top: 28px;
+    margin-left: 16%;
+    margin-right: 16%;
+    margin-bottom: 10px;
+    font-size: 17px;
+    color: #555;
+}
+
+.latest-events {
+    background-color: #c1d4d5;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+    margin-top: 30px;    
+    padding: 20px 20px 30px 20px;   
+    border-radius: 40px;
+}
+
+.events-grid {
+    display: flex;
+    column-count: 3;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.events-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 0px rgba(0,0,0,0.1);
+    overflow: hidden;
+    width: 350px;
+    margin: 20px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.events-card:hover {
+    display: inline-block;
+    transform: translateY(-15px);
+}
+
+.card-back {
+    display: none;           
+    position: relative;   
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    background-color: #555;  
+    color: #fff;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.events-card.active .card-front {
+    display: none;
+}
+
+.events-card.active .card-back {
+    display: block;
+}
+
+.event-image {
+    position: relative;
+    width: 350px;
+    height: 270px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.event-img {
+    margin-top: 23px;
+    margin-left: 23px;
+    width: 304px;
+    height: 250px;
+    object-fit: cover;
+    display: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.event-img.active {
+    display: block;
+}
+
+.img-btn {
+    position: absolute;
+    top: 57%;
+    transform: translateY(-80%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 7.5px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.img-btn.prev {
+    left: 6px;
+}
+
+.img-btn.next {
+    right: 6px;
+}
+
+.events-info {
+    padding: 15px;
+}
+
+.h2-info {
+    font-size: 20px;
+    margin: 10px 0 5px 0;
+    font-weight: bold;
+    position: relative;
+    cursor: pointer;
+}
+
+.h2-info:hover {
+    color: #6893a5; 
+}
+
+.p-info {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 13px;
+}
+
+.events-date {
+    font-size: 12px;
+    color: #777;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px); 
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+
+    .slogan-section {
+        height: 250px;
+    }
+
+    .NUSAE-information {
+        margin-left: 10%;
+        margin-right: 10%;
+        font-size: 15px;
+    }
+
+    .latest-events {
+        padding: 15px 15px 25px 15px;
+        border-radius: 30px;
+    }
+
+    .events-grid {
+        flex-direction: column;
+        column-count: 1;
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .events-card {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .event-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .event-img {
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .img-btn {
+        top: 50%;
+        padding: 6px 10px;
+    }
+
+    .events-info {
+        padding: 10px;
+    }
+
+    .h2-info {
+        font-size: 18px;
+    }
+
+    .p-info {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .events-date {
+        font-size: 11px;
+    }
+
+    .h2-event {
+        font-size: 32px;
+    }
+}

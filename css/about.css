@@ -1,0 +1,158 @@
+.container {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.angklung-info {
+    background-image: url('../image/angklung2.png'); 
+    background-size: 40%;     
+    background-position: left; 
+    background-repeat: no-repeat;
+    background-color: #d4d4d4;
+    padding: 80px 30px;
+    position: relative;
+    margin-bottom: 40px;
+    margin-top: 20px;
+    border-radius: 40px 0 0 40px;
+}
+
+.angklung-info::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.angklung-info > * {
+    position: relative;
+    z-index: 1; 
+}
+
+.title-info {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.title-info:hover {
+    color: #6893a5;
+    transition: color 0.5s ease;
+}
+
+
+.p-info {
+    font-size: 18px;
+    margin-top: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.angklung-info h2 {
+    margin-left: 57%;
+}
+
+.angklung-info p {
+    font-size: 18px;
+    margin-left: 50%;
+    margin-right: 7%;
+}
+
+.ensemble-info h2{
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.ensemble-info p{
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.angklung-img {
+    top: 50%;
+    left: 10%;
+    height: 300px;
+    width: auto;
+}
+
+.vision-mission {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.ensemble-vision,
+.ensemble-mission {
+    background-color: #c1d4d5;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+.vision-mission .title-info {
+    margin-bottom: 20px;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px); 
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+
+    .angklung-info {
+        background-image: none;
+        padding: 40px 20px;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    .angklung-info h2 {
+        margin-left: 0;
+        font-size: 32px;
+    }
+
+    .angklung-info p {
+        margin-left: 0;
+        margin-right: 0;
+        font-size: 16px;
+    }
+
+    .title-info {
+        font-size: 32px;
+    }
+
+    .p-info {
+        font-size: 16px;
+        margin-top: 20px;
+    }
+
+    .ensemble-info h2 {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .ensemble-info p {
+        margin-bottom: 40px;
+        padding: 0 10px;
+    }
+
+    .vision-mission {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .ensemble-vision,
+    .ensemble-mission {
+        padding: 20px;
+        border-radius: 20px;
+    }
+}
